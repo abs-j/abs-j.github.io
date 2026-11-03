@@ -1,0 +1,8 @@
+{
+  "top": 5,
+  "items": [
+    { "name": "weight scale", "maxPrice": 40, "keywords": ["digital weight scale", "bathroom scale"], "exclude": ["parts", "broken", "kitchen"] },
+    { "name": "bicycle", "maxPrice": 300, "keywords": ["road bike", "hybrid bike"], "sources": ["marketplace"] },
+    { "name": "poker gear", "maxPrice": 80, "keywords": ["poker chips set", "card shuffler", "poker table top"] }
+  ]
+}
